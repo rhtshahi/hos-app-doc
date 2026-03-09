@@ -21,7 +21,7 @@
     
     
       
-        <title>Medications - HOS Docs</title>
+        <title>Medication - HOS Docs</title>
       
     
     
@@ -98,7 +98,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Medications
+              Medication
             
           </span>
         </div>
@@ -314,7 +314,7 @@
   <span class="md-ellipsis">
     
   
-    Medications
+    Medication
   
 
     
@@ -332,7 +332,7 @@
   <span class="md-ellipsis">
     
   
-    Medications
+    Medication
   
 
     
@@ -393,23 +393,6 @@
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Fetch Current Medication">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#field-details_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Field Details
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -542,23 +525,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Fetch Current Medication">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#field-details_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Field Details
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -630,7 +596,7 @@
 
 <h1 id="medication">Medication</h1>
 <h2 id="upload-medication">Upload Medication</h2>
-<p><strong>API URL:</strong> <code>/api/self/own/medications/create</code></p>
+<p><strong>API URL:</strong> <code>baseURL/api/self/own/medications/create</code></p>
 <h3 id="field-details">Field Details</h3>
 <table>
 <thead>
@@ -642,117 +608,64 @@
 <tbody>
 <tr>
 <td>medicine_name</td>
-<td>Name of medicine (e.g. Paracetamol)</td>
+<td>Name of medicine (e.g Paracetamol)</td>
 </tr>
 <tr>
 <td>medication_strength</td>
-<td>Strength of medicine (e.g. 500mg)</td>
+<td>Strength of Medicine (e.g 500mg)</td>
 </tr>
 <tr>
 <td>medication_days</td>
-<td>Number of days to consume (e.g. 5 days)</td>
+<td>Number of days to consume (e.g 5 days)</td>
 </tr>
 <tr>
 <td>medication_frequency</td>
-<td>How often medicine should be taken (e.g. Once daily)</td>
+<td>How often medicine should be taken (e.g Once daily)</td>
 </tr>
 <tr>
 <td>medication_instruction</td>
-<td>Instruction for taking medicine (e.g. After meal)</td>
+<td>Instruction for taking medicine (e.g After meal)</td>
 </tr>
 <tr>
 <td>medication_notes</td>
-<td>Additional notes about medicine (e.g. Avoid sunlight)</td>
+<td>Additional notes about medicine (e.g Avoid Sunlight)</td>
 </tr>
 <tr>
 <td>file</td>
-<td>Upload prescription file or image</td>
+<td>Upload Prescription file or image</td>
 </tr>
 </tbody>
 </table>
 <hr />
 <h2 id="fetch-current-medication">Fetch Current Medication</h2>
-<p><strong>API URL:</strong> <code>/api/medications</code></p>
-<h3 id="field-details_1">Field Details</h3>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>medicine_name</td>
-<td>Name of medicine</td>
-</tr>
-<tr>
-<td>medication_strength</td>
-<td>Strength of medicine</td>
-</tr>
-<tr>
-<td>medication_days</td>
-<td>Number of days the medicine should be taken</td>
-</tr>
-<tr>
-<td>medication_frequency</td>
-<td>Frequency of medicine intake</td>
-</tr>
-<tr>
-<td>medication_instruction</td>
-<td>Instructions for taking the medicine</td>
-</tr>
-<tr>
-<td>medication_notes</td>
-<td>Additional notes about the medicine</td>
-</tr>
-<tr>
-<td>file</td>
-<td>Uploaded prescription file or image</td>
-</tr>
-</tbody>
-</table>
+<p><strong>API URL:</strong> <code>baseURL/api/medications</code></p>
+<p>This gives the list of current medicines being taken if any. The fields are the same as provided while uploading the medicine.</p>
 <hr />
 <h2 id="user-workflow">User Workflow</h2>
 <ol>
-<li>The user sees a screen showing the <strong>current medications list</strong>.</li>
-<li>If medications exist, they are displayed with details such as <strong>name, strength, frequency, and notes</strong>.</li>
-<li>If no medications are available, a message <strong>"No Medications Found"</strong> is displayed.</li>
-<li>The user taps the <strong>Add Medicine</strong> button.</li>
-<li>The user is navigated to the <strong>Upload Medication Screen</strong>.</li>
-<li>The user fills in the medication details and uploads the <strong>prescription file or image</strong>.</li>
-<li>The user taps <strong>Upload</strong> to submit the medication details.</li>
-<li>After uploading, the user is navigated back to the <strong>Current Medication Screen</strong>, where the updated medication list is displayed.</li>
+<li>The user sees a screen with an icon/button labeled “Add Medicine” on the top followed by a list of current medications with information such as name, strength, frequency, notes, etc.  </li>
+<li>If no previous medications are there, just a message “No Medications found” is shown on the screen instead of the list.</li>
+<li>The user is navigated to the Upload Medication Screen where a user sees a screen with input fields/form for the required fields when tapping on the “Add Medicine” button/icon.</li>
+<li>The user enters the medicine details along with the prescription file or image.</li>
+<li>The user uploads the medication details by tapping the Upload button after filling in the required information.</li>
+<li>The user is navigated back to the Current Medication Screen after the medicine is uploaded.</li>
 </ol>
 <hr />
 <h2 id="screen-flow">Screen Flow</h2>
 <p><strong>Current Medication Screen → Upload Medication Screen → Current Medication Screen</strong></p>
-<hr />
 <h3 id="current-medication-screen">Current Medication Screen</h3>
-<p><strong>Shows</strong>
-- <strong>Add Medicine</strong> button at the top
-- List of current medications including:
-  - Medicine name
-  - Strength
-  - Frequency
-  - Notes
-- If no medications exist, show the message <strong>"No Medications Found"</strong></p>
+<p><strong>Shows:</strong>
+- A screen with an “Add Medicine” button at the top followed by a list of current medications.
+- If there are no current medications, show a meaningful message informing the user.</p>
 <p><strong>Action</strong>
-- Tap <strong>Add Medicine</strong> → Navigate to <strong>Upload Medication Screen</strong></p>
+- Tap “Add Medicine” button → Navigate to Upload Medication Screen to add the medication</p>
 <hr />
 <h3 id="upload-medication-screen">Upload Medication Screen</h3>
-<p><strong>Shows</strong>
-- Form with fields for:
-  - Medicine Name
-  - Medicine Strength
-  - Number of Days
-  - Frequency
-  - Instructions
-  - Notes
-  - Prescription file upload
-- <strong>Upload</strong> button at the bottom</p>
+<p><strong>Shows:</strong>
+- A screen with a form for necessary details to be uploaded
+- “Upload” button at the bottom</p>
 <p><strong>Action</strong>
-- Fill in the required details and tap <strong>Upload</strong> → Medication is uploaded and the user is navigated back to the <strong>Current Medication Screen</strong></p>
+- Fill necessary details and tap Upload → The medicine details are uploaded and the user is navigated to the Current Medication Screen where the user can see the list of uploaded medicines.</p>
 
 
 
