@@ -53,10 +53,7 @@
 
 1. The user sees a list of doctors with relevant information such as **availability, department, and pricing**.
 2. The user selects a doctor.
-3. The user chooses:
-   - Appointment Date
-   - Time
-   - Appointment Type (Online / Onsite)
+3. The user chooses: Appointment Date, Time, Appointment Type (Online / Onsite)
 4. The user is shown **payment options**: Pay Now or Pay Later.
 5. The user reviews the details and confirms the appointment booking.
 
