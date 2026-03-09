@@ -1,0 +1,10 @@
+site_name: HOS Docs
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Features:
+      - Appointment: features/appointment.md
+      - Medications: features/medication.md
